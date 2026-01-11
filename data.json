@@ -1,0 +1,62 @@
+[
+    {
+        "name": "muzammil",
+        "age": 22,
+        "email": "muzammil@gmail.com",
+        "pin": 1234,
+        "accountno": 1234,
+        "balance": 0
+    },
+    {
+        "name": "Almaz",
+        "age": 21,
+        "email": "almaz@gmail.com",
+        "pin": 3421,
+        "accountno": "#YP193L",
+        "balance": 3000
+    },
+    {
+        "name": "Muzammil",
+        "age": 22,
+        "email": "muzammil@gmail.com",
+        "pin": 3421,
+        "accountno": "z!11jB9",
+        "balance": 3000
+    },
+    {
+        "name": "Muktiyar",
+        "age": 19,
+        "email": "muktiyar@gmail.com",
+        "pin": 7896,
+        "accountno": "z@W1U13",
+        "balance": 500,
+        "transactions": [
+            "Deposited \u20b91000",
+            "Withdrew \u20b9500"
+        ]
+    },
+    {
+        "name": "izma",
+        "age": 19,
+        "email": "izma@gmail.com",
+        "pin": 2416,
+        "accountno": "E87y%L3",
+        "balance": 1000,
+        "transactions": [
+            "Deposited \u20b95000",
+            "Withdrew \u20b94000"
+        ]
+    },
+    {
+        "name": "Almaz B",
+        "age": 21,
+        "email": "almaz@gmail.com",
+        "pin": 4321,
+        "accountno": "0^4F7Xw",
+        "balance": 2000,
+        "transactions": [
+            "Deposited \u20b95000",
+            "Withdrew \u20b93000"
+        ]
+    }
+]
